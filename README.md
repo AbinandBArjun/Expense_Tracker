@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Expense Tracker
 
 A simple full-stack expense tracker web application built using Node.js, Express, SQLite, and Vanilla JavaScript.
@@ -249,3 +250,7 @@ Possible enhancements:
 # Author
 
 Abinand B Arjun
+=======
+# Expense_Tracker
+Expense Tracker to add, edit, view, filtering and analyzing the summary 
+>>>>>>> d77543777d74d36c4a9e176c84f63df5e24b5832
