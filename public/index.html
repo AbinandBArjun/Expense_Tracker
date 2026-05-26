@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Expense Tracker</h1>
+
+        <!-- Expense Form -->
+        <div class="form-section">
+
+            <h2>Add Expense</h2>
+
+            <form id="expense-form">
+
+                <input 
+                    type="text"
+                    id="title"
+                    placeholder="Expense Title"
+                    required
+                >
+
+                <input 
+                    type="number"
+                    id="amount"
+                    placeholder="Amount"
+                    required
+                >
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="food">Food</option>
+                    <option value="transport">Transport</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="bills">Bills</option>
+                    <option value="entertainment">Entertainment</option>
+                </select>
+
+                <input 
+                    type="date"
+                    id="date"
+                    required
+                >
+
+                <textarea
+                    id="note"
+                    placeholder="Note"
+                ></textarea>
+
+                <button type="submit">
+                    Add Expense
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Summary Section -->
+        <div class="summary-section">
+
+            <h2>Monthly Summary</h2>
+
+            <div id="summary"></div>
+
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+
+            <h2>Filters</h2>
+
+            <input type="text" id="search-title" placeholder="Search title">
+
+            <select id="filter-category">
+                <option value="">All Categories</option>
+                <option value="food">Food</option>
+                <option value="transport">Transport</option>
+                <option value="shopping">Shopping</option>
+                <option value="bills">Bills</option>
+                <option value="entertainment">Entertainment</option>
+            </select>
+
+            <input type="date" id="from-date">
+            <input type="date" id="to-date">
+
+            <button id="filter-btn">
+                Apply Filters
+            </button>
+
+        </div>
+
+        <!-- Expense List -->
+        <div class="expense-section">
+
+            <h2>Expenses</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Note</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="expense-list">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

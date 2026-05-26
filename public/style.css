@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e0e7ff, #f4f4f4);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #111827;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #374151;
+}
+
+.form-section,
+.filter-section,
+.summary-section,
+.expense-section {
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+td button {
+    margin: 5px;
+}
+button:hover {
+    background-color: #374151;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    display: block;
+    overflow-x: auto;
+}
+
+table th {
+    background-color: #111827;
+    color: white;
+}
+
+table td,
+table th {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+    background-color: #f9fafb;
+}
+.summary-card {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
